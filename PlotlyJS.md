@@ -1,4 +1,4 @@
-```
+```vim
 let g:previm_extra_libraries = [
 \  {
 \    'name': 'plotly',
