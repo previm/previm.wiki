@@ -20,7 +20,6 @@ If you want topic-of-contents lists.
 let g:previm_extra_libraries = [
 \  {
 \    'name': 'markdown-it-anchor',
-\    'enabled': v:true,
 \    'files': [
 \      {
 \        'type': 'js',
@@ -32,7 +31,6 @@ let g:previm_extra_libraries = [
 \  },
 \  {
 \    'name': 'markdown-it-toc-done-right',
-\    'enabled': v:true,
 \    'files': [
 \      {
 \        'type': 'js',
