@@ -25,6 +25,26 @@ let g:previm_extra_libraries = [
 \        ],
 \      },
 \      {
+\        'type': 'font',
+\        'path': '_/css/extra/fonts/KaTeX_Main-Regular.woff2',
+\        'url': 'https://github.com/KaTeX/KaTeX/blob/main/fonts/KaTeX_Main-Regular.woff2',
+\      },
+\      {
+\        'type': 'font',
+\        'path': '_/css/extra/fonts/KaTeX_Math-Italic.woff2',
+\        'url': 'https://github.com/KaTeX/KaTeX/blob/main/fonts/KaTeX_Math-Italic.woff2',
+\      },
+\      {
+\        'type': 'font',
+\        'path': '_/css/extra/fonts/KaTeX_Size2-Regular.woff2',
+\        'url': 'https://github.com/KaTeX/KaTeX/blob/main/fonts/KaTeX_Size2-Regular.woff2',
+\      },
+\      {
+\        'type': 'font',
+\        'path': '_/css/extra/fonts/KaTeX_Size3-Regular.woff2',
+\        'url': 'https://github.com/KaTeX/KaTeX/blob/main/fonts/KaTeX_Size3-Regular.woff2',
+\      },
+\      {
 \        'type': 'js',
 \        'path': '_/js/extra/katex.min.js',
 \        'url': 'https://cdn.jsdelivr.net/npm/katex@latest/dist/katex.min.js',
