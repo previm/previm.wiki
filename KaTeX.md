@@ -26,23 +26,63 @@ let g:previm_extra_libraries = [
 \      },
 \      {
 \        'type': 'font',
+\        'path': '_/css/extra/fonts/KaTeX_Main-Regular.ttf',
+\        'url': 'https://raw.githubusercontent.com/KaTeX/KaTeX/main/fonts/KaTeX_Main-Regular.ttf',
+\      },
+\      {
+\        'type': 'font',
+\        'path': '_/css/extra/fonts/KaTeX_Main-Regular.woff',
+\        'url': 'https://raw.githubusercontent.com/KaTeX/KaTeX/main/fonts/KaTeX_Main-Regular.woff',
+\      },
+\      {
+\        'type': 'font',
 \        'path': '_/css/extra/fonts/KaTeX_Main-Regular.woff2',
-\        'url': 'https://github.com/KaTeX/KaTeX/blob/main/fonts/KaTeX_Main-Regular.woff2',
+\        'url': 'https://raw.githubusercontent.com/KaTeX/KaTeX/main/fonts/KaTeX_Main-Regular.woff2',
+\      },
+\      {
+\        'type': 'font',
+\        'path': '_/css/extra/fonts/KaTeX_Math-Italic.ttf',
+\        'url': 'https://raw.githubusercontent.com/KaTeX/KaTeX/main/fonts/KaTeX_Math-Italic.ttf',
+\      },
+\      {
+\        'type': 'font',
+\        'path': '_/css/extra/fonts/KaTeX_Math-Italic.woff',
+\        'url': 'https://raw.githubusercontent.com/KaTeX/KaTeX/main/fonts/KaTeX_Math-Italic.woff',
 \      },
 \      {
 \        'type': 'font',
 \        'path': '_/css/extra/fonts/KaTeX_Math-Italic.woff2',
-\        'url': 'https://github.com/KaTeX/KaTeX/blob/main/fonts/KaTeX_Math-Italic.woff2',
+\        'url': 'https://raw.githubusercontent.com/KaTeX/KaTeX/main/fonts/KaTeX_Math-Italic.woff2',
+\      },
+\      {
+\        'type': 'font',
+\        'path': '_/css/extra/fonts/KaTeX_Size2-Regular.ttf',
+\        'url': 'https://raw.githubusercontent.com/KaTeX/KaTeX/main/fonts/KaTeX_Size2-Regular.ttf',
+\      },
+\      {
+\        'type': 'font',
+\        'path': '_/css/extra/fonts/KaTeX_Size2-Regular.woff',
+\        'url': 'https://raw.githubusercontent.com/KaTeX/KaTeX/main/fonts/KaTeX_Size2-Regular.woff',
 \      },
 \      {
 \        'type': 'font',
 \        'path': '_/css/extra/fonts/KaTeX_Size2-Regular.woff2',
-\        'url': 'https://github.com/KaTeX/KaTeX/blob/main/fonts/KaTeX_Size2-Regular.woff2',
+\        'url': 'https://raw.githubusercontent.com/KaTeX/KaTeX/main/fonts/KaTeX_Size2-Regular.woff2',
+\      },
+\      {
+\        'type': 'font',
+\        'path': '_/css/extra/fonts/KaTeX_Size3-Regular.ttf',
+\        'url': 'https://raw.githubusercontent.com/KaTeX/KaTeX/main/fonts/KaTeX_Size3-Regular.ttf',
+\      },
+\      {
+\        'type': 'font',
+\        'path': '_/css/extra/fonts/KaTeX_Size3-Regular.woff',
+\        'url': 'https://raw.githubusercontent.com/KaTeX/KaTeX/main/fonts/KaTeX_Size3-Regular.woff',
 \      },
 \      {
 \        'type': 'font',
 \        'path': '_/css/extra/fonts/KaTeX_Size3-Regular.woff2',
-\        'url': 'https://github.com/KaTeX/KaTeX/blob/main/fonts/KaTeX_Size3-Regular.woff2',
+\        'url': 'https://raw.githubusercontent.com/KaTeX/KaTeX/main/fonts/KaTeX_Size3-Regular.woff2',
 \      },
 \      {
 \        'type': 'js',
